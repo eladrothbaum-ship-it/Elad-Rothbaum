@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elad Rothbaum</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #050816;
+  color: white;
+  direction: rtl;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 20px;
+}
+
+.btn {
+  background: white;
+  color: black;
+  padding: 10px 16px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  color: #ccc;
+  margin-top: 10px;
+}
+
+.images {
+  margin-top: 30px;
+  display: grid;
+  gap: 20px;
+}
+
+.images img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+@media (min-width: 700px) {
+  .images {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="nav">
+    <div>Elad Rothbaum</div>
+    <a href="#" class="btn">בוא נדבר</a>
+  </div>
+
+  <div class="hero">
+    <h1>הופכים ידע מקצועי לתוכן שמייצר אמון ולקוחות</h1>
+    <p>אסטרטגיית תוכן • נוכחות דיגיטלית • מדיה</p>
+  </div>
+
+  <div class="images">
+    <img src="image1.jpeg">
+    <img src="image2.jpeg">
+    <img src="image3.jpeg">
+  </div>
+
+</div>
+
+</body>
+</html>
